@@ -112,3 +112,4 @@ date,strategy,regime,portfolio_value,sharpe,expected_return,annual_vol,orders_pl
 2026-11-30,HRP,RISK_OFF,796.12,-0.9897,0.0152,0.0301,0,"{""SHV"": 0.9051, ""TLT"": 0.0924}","no_rebalance; BREAKER de-risk only: -30.6% from HWM $1,148 (trip $803), session 6/63; ml_shadow p=0.26 would_mult=0.76"
 2026-12-01,HRP,RISK_OFF,793.07,-1.0433,0.0137,0.03,0,"{""SHV"": 0.9057, ""TLT"": 0.0918}","no_rebalance; BREAKER de-risk only: -30.9% from HWM $1,148 (trip $803), session 7/63; ml_shadow p=0.89 would_mult=0.40"
 2026-12-02,MAX_SHARPE,CHOPPY,792.4,0.4776,0.1441,0.2074,2,"{""SHV"": 0.9302, ""TLT"": 0.0694}","BREAKER de-risk only: -31.0% from HWM $1,148 (trip $803), session 8/63; ml_shadow p=0.89 would_mult=0.40"
+2026-12-03,MAX_SHARPE,CHOPPY,792.75,0.4615,0.1363,0.1978,0,"{""SHV"": 0.93, ""TLT"": 0.0696}","no_rebalance; BREAKER de-risk only: -30.9% from HWM $1,148 (trip $803), session 9/63; ml_shadow p=0.88 would_mult=0.40"
