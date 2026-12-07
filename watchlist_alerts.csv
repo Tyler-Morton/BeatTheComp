@@ -106,3 +106,4 @@ timestamp,ticker,price,today_pct,mom_5d,sentiment_score,reason
 2026-11-30T14:30:54.682879,TSLA,415.93,0.0398,0.2027,0.0,5d momentum +20.3%
 2026-11-30T14:30:54.682879,PLTR,172.76,0.0034,0.204,0.0,5d momentum +20.4%
 2026-12-03T14:30:59.295845,COIN,96.28,-0.1093,-0.0717,0.0,single-day move -10.9%
+2026-12-07T14:30:56.391158,TSLA,365.66,-0.1096,-0.1162,0.0,single-day move -11.0%
