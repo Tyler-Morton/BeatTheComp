@@ -1,9 +1,9 @@
 {
  "ath": 913.13,
- "equity": 831.370968939073,
+ "equity": 832.9199118199133,
  "held": {
-  "SHV": 0.7005843875014877,
-  "TLT": 0.29941561249851245
+  "SHV": 0.6994085753022931,
+  "TLT": 0.30059142469770694
  },
  "incumbent": {
   "B": {
@@ -27,8 +27,8 @@
   "regime": "RISK_OFF",
   "strategy": "HRP"
  },
- "last_run_date": "2026-12-10",
- "marked_through": "2026-12-09",
+ "last_run_date": "2026-12-11",
+ "marked_through": "2026-12-10",
  "pending_cost": 0.0,
  "started": "2026-10-14",
  "variant": "V3",
